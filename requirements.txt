@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+flask
+flask-cors
+easyocr
+opencv-python-headless
+gspread
+oauth2client
+numpy
+Pillow
+gunicorn
